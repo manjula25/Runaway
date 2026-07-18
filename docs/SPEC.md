@@ -1,7 +1,7 @@
 # Warm Handoff — POC Build Spec (AI Core)
 
-**Project:** Runway / Warm Handoff · **Track:** ACL Caregiver AI Prize Challenge, Track 2 (Extending the Caregiver Workforce)
-**Status:** Build-ready spec · **Source concept:** [`runnway.md`](../runnway.md) · **Planning record:** [wayfinder map #1](https://github.com/manjula25/Runaway/issues/1)
+**Project:** Warm Handoff · **Track:** ACL Caregiver AI Prize Challenge, Track 2 (Extending the Caregiver Workforce)
+**Status:** Build-ready spec · **Source concept:** [`runnway.md`](../runnway.md) · **Planning record:** [wayfinder map #1](https://github.com/manjula25/Warm-Handoff/issues/1)
 
 > A covering worker walks into a home-care visit blind. **Warm Handoff** reads one client's scattered records and produces a **cited, one-screen brief** — recent changes and safety cautions first, routine below. Anything the records don't support is shown as *"not documented"* rather than guessed. This document specifies the **AI core** POC: synthetic records in → cited one-screen HTML brief out. A developer should be able to implement it from this spec without further open decisions.
 
@@ -237,17 +237,17 @@ LLM stages run behind a guard. On API error/timeout, structured-output refusal, 
 
 | Spec section | Ticket |
 |---|---|
-| §2 stack / model | [#12](https://github.com/manjula25/Runaway/issues/12), [#2](https://github.com/manjula25/Runaway/issues/2) |
-| §3 architecture, §6.3 logging, §6.4 resilience | [#2](https://github.com/manjula25/Runaway/issues/2) |
-| §4 data model & fixture | [#3](https://github.com/manjula25/Runaway/issues/3) |
-| §5.1 retrieval | [#4](https://github.com/manjula25/Runaway/issues/4) |
-| §5.2 extraction | [#5](https://github.com/manjula25/Runaway/issues/5) |
-| §5.3 change detection | [#6](https://github.com/manjula25/Runaway/issues/6) |
-| §5.4 firewall | [#8](https://github.com/manjula25/Runaway/issues/8) |
-| §5.5 chain | [#7](https://github.com/manjula25/Runaway/issues/7) |
-| §5.6 brief layout | [#9](https://github.com/manjula25/Runaway/issues/9) |
-| §6.1 abstain policy | [#11](https://github.com/manjula25/Runaway/issues/11) |
-| §6.2 must-catch list | [#10](https://github.com/manjula25/Runaway/issues/10) |
+| §2 stack / model | [#12](https://github.com/manjula25/Warm-Handoff/issues/12), [#2](https://github.com/manjula25/Warm-Handoff/issues/2) |
+| §3 architecture, §6.3 logging, §6.4 resilience | [#2](https://github.com/manjula25/Warm-Handoff/issues/2) |
+| §4 data model & fixture | [#3](https://github.com/manjula25/Warm-Handoff/issues/3) |
+| §5.1 retrieval | [#4](https://github.com/manjula25/Warm-Handoff/issues/4) |
+| §5.2 extraction | [#5](https://github.com/manjula25/Warm-Handoff/issues/5) |
+| §5.3 change detection | [#6](https://github.com/manjula25/Warm-Handoff/issues/6) |
+| §5.4 firewall | [#8](https://github.com/manjula25/Warm-Handoff/issues/8) |
+| §5.5 chain | [#7](https://github.com/manjula25/Warm-Handoff/issues/7) |
+| §5.6 brief layout | [#9](https://github.com/manjula25/Warm-Handoff/issues/9) |
+| §6.1 abstain policy | [#11](https://github.com/manjula25/Warm-Handoff/issues/11) |
+| §6.2 must-catch list | [#10](https://github.com/manjula25/Warm-Handoff/issues/10) |
 
 ---
 

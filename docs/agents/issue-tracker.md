@@ -1,6 +1,6 @@
 # Issue tracker: GitHub
 
-Issues and PRDs for this repo live as GitHub issues in `manjula25/Runaway`. Use the `gh` CLI for all operations.
+Issues and PRDs for this repo live as GitHub issues in `manjula25/Warm-Handoff`. Use the `gh` CLI for all operations.
 
 ## Conventions
 

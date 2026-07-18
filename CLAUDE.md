@@ -1,4 +1,4 @@
-# Runway — Warm Handoff (ACL Caregiver AI Prize Challenge, Track 2)
+# Warm Handoff — ACL Caregiver AI Prize Challenge (Track 2)
 
 A verified continuity brief for home-care coverage visits. See `runnway.md` for the full concept and `Claude-ACL-Caregiver/` for the challenge materials and rubric.
 
@@ -6,7 +6,7 @@ A verified continuity brief for home-care coverage visits. See `runnway.md` for 
 
 ### Issue tracker
 
-Issues and PRDs live as **GitHub issues** in `manjula25/Runaway` (via the `gh` CLI). External PRs **are** a triage surface. See `docs/agents/issue-tracker.md`.
+Issues and PRDs live as **GitHub issues** in `manjula25/Warm-Handoff` (via the `gh` CLI). External PRs **are** a triage surface. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
