@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+build/
+*.log
+
+# Editor / OS
+.idea/
+.vscode/
+*.swp
+
+# Local data (keep synthetic sample data explicit; never commit real PHI)
+data/local/
+*.local.json
