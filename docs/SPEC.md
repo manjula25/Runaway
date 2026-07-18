@@ -1,7 +1,7 @@
 # Warm Handoff — POC Build Spec (AI Core)
 
 **Project:** Warm Handoff · **Track:** ACL Caregiver AI Prize Challenge, Track 2 (Extending the Caregiver Workforce)
-**Status:** Build-ready spec · **Source concept:** [`runnway.md`](../runnway.md) · **Planning record:** [wayfinder map #1](https://github.com/manjula25/Warm-Handoff/issues/1)
+**Status:** Build-ready spec · **Source concept:** [`warm-handoff.md`](../warm-handoff.md) · **Planning record:** [wayfinder map #1](https://github.com/manjula25/Warm-Handoff/issues/1)
 
 > A covering worker walks into a home-care visit blind. **Warm Handoff** reads one client's scattered records and produces a **cited, one-screen brief** — recent changes and safety cautions first, routine below. Anything the records don't support is shown as *"not documented"* rather than guessed. This document specifies the **AI core** POC: synthetic records in → cited one-screen HTML brief out. A developer should be able to implement it from this spec without further open decisions.
 

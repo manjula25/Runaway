@@ -1,6 +1,6 @@
 # Warm Handoff — ACL Caregiver AI Prize Challenge (Track 2)
 
-A verified continuity brief for home-care coverage visits. See `runnway.md` for the full concept and `Claude-ACL-Caregiver/` for the challenge materials and rubric.
+A verified continuity brief for home-care coverage visits. See `warm-handoff.md` for the full concept and `Claude-ACL-Caregiver/` for the challenge materials and rubric.
 
 ## Agent skills
 
